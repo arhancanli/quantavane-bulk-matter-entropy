@@ -5,7 +5,7 @@
 \newcommand{\eps}{\varepsilon}\newcommand{\cut}{\operatorname{cut}}\newcommand{\Per}{\operatorname{Per}}\newcommand{\tr}{\operatorname{tr}}
 \newcommand{\A}{\mathcal A}\newcommand{\F}{\mathfrak F}\newcommand{\RK}{\mathcal R_K}\newcommand{\C}{\mathbb C}\newcommand{\Z}{\mathbb Z}
 \emergencystretch=1.5em
-\title{\vspace{-8mm}Do holographic entropy inequalities pass from bulk matter to the boundary?\\\large Particles, free fields and the size of the bulk regions}
+\title{\vspace{-8mm}Do holographic entropy inequalities pass\\from bulk matter to the boundary?\\\large Particles, free fields and the size of the bulk regions}
 \author{Arhan Canli\\[2pt]\small Quantavane\\\small\texttt{arhan@quantavane.com}}
 \date{Preprint, version 1.0, 24 December 2026}
 \begin{document}
@@ -144,7 +144,7 @@ Let $\kappa=c/(4s\log p)$. For $\nu\le\kappa/G$ the last term is $\ge0$. For $r=
 (b) For subadditivity, $S(X)+S(Y)\ge S(X\cup Y)$ and $S(X)+S(X\cup Y)\ge S(Y)$, use unions and differences of near-minimal regions, and the same inequalities and strong subadditivity (SSA) for $S_\Psi$. Let $X,Y,Z$ be disjoint sets of parties, and let $a,b,c$ be admissible regions for $X\cup Y$, $Y\cup Z$, $Z\cup X$ whose values are within $\delta$ of the infimum. Put
 \begin{equation}\label{reg}x=(a\cap c)\setminus b,\quad y=(a\cap b)\setminus c,\quad z=(b\cap c)\setminus a,\quad g=a\cap b\cap c,\quad T=x\cup y\cup z\cup g .\end{equation}
 The sets $x,y,z$ and $a\cup b\cup c$ are admissible for $X,Y,Z$ and $X\cup Y\cup Z$. Their perimeters have at most the sum $\Per(a)+\Per(b)+\Per(c)$: if two points differ in $j$ of the sets $a,b,c$, they differ in at most $j$ of the four sets $x,y,z,a\cup b\cup c$; for sets of finite perimeter use the structure of Caccioppoli partitions \cite[Theorem~4.17]{AFP}. For the entropies, SSA gives
-\[S(a)+S(T)\ge S(xyg)+S(T\cup a),\quad S(b)+S(T\cup a)\ge S(yzg)+S(T\cup a\cup b),\quad S(c)+S(T\cup a\cup b)\ge S(xzg)+S(a\cup b\cup c)\]
+\begin{gather*}S(a)+S(T)\ge S(xyg)+S(T\cup a),\qquad S(b)+S(T\cup a)\ge S(yzg)+S(T\cup a\cup b),\\S(c)+S(T\cup a\cup b)\ge S(xzg)+S(a\cup b\cup c)\end{gather*}
 and $S(yzg)+S(xg)\ge S(yz)+S(x)$. The sum of these four inequalities and of $-I_3(xg:y:z)\ge-\eps$ is
 \begin{equation}\label{four}S(a)+S(b)+S(c)\ \ge\ S(x)+S(y)+S(z)+S(a\cup b\cup c)-\eps .\end{equation}
 This is \cite[(4.12)]{AHR} with an error. So $-I_3(X{:}Y{:}Z)\ge-\eps-3\delta$ on the boundary, for every $\delta>0$. For $n\le4$ there are no other facets.
@@ -270,7 +270,7 @@ Theorem \ref{all} & by hand; the main step is due to \cite{HOW}; uses \cite[Prop
 Theorem \ref{time} & by hand; assumes (FLM) with extremal surfaces and (Sep) & \texttt{check\_curves.py}, the matchings\\\bottomrule
 \end{tabular}}
 
-\medskip\noindent The programs are in the folder \texttt{programs} of \url{https://github.com/arhancanli/quantavane-bulk-matter-entropy}. Each check has a control, a wrong statement that it has to reject, except 1.2, 1.3 and 2.0 of \texttt{check\_curves.py}, which compare integers. \texttt{check\_curves.py} uses integers, except for the matchings; the other two use floating point numbers.
+\medskip\noindent The programs are in the folder \texttt{programs} of the repository\\\url{https://github.com/arhancanli/quantavane-bulk-matter-entropy}.\\Each check has a control, a wrong statement that it has to reject, except 1.2, 1.3 and 2.0 of \texttt{check\_curves.py}, which compare integers. \texttt{check\_curves.py} uses integers, except for the matchings; the other two use floating point numbers.
 
 \section*{Earlier work}
 Besides the work named under Credit we found no earlier paper with the statements of Theorems \ref{part}(a), \ref{field} and \ref{time}. The search (24 December 2026) covered the titles of all papers on INSPIRE that cite \cite{AHR}, \cite{AEPU}, \cite{HS}, \cite{ABC}, \cite{AMM} or \cite{CDDS1,CDDS2}, the first results on GitHub, passages in 18 papers near our lemmas, and the record of \cite{Li}, whose DOI leads to version 4 of 23 December 2026. The search is not complete: DataCite did not answer; Zenodo, HAL and hexagonmath.org were not searched for these statements; from the arXiv listings hep-th, quant-ph and math-ph of December 2026, and from the papers since July 2026 that cite \cite{HNQTWY} or \cite{CSWZ}, we read only the titles that a filter of key words left.
