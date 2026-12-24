@@ -1,0 +1,314 @@
+\documentclass[10pt]{article}
+\usepackage[a4paper,margin=2.2cm,top=1.9cm,bottom=2.1cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,url,booktabs,array}
+\newtheorem{theorem}{Theorem}\newtheorem{proposition}[theorem]{Proposition}\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\eps}{\varepsilon}\newcommand{\cut}{\operatorname{cut}}\newcommand{\Per}{\operatorname{Per}}\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\A}{\mathcal A}\newcommand{\F}{\mathfrak F}\newcommand{\RK}{\mathcal R_K}\newcommand{\C}{\mathbb C}\newcommand{\Z}{\mathbb Z}
+\emergencystretch=1.5em
+\title{\vspace{-8mm}Do holographic entropy inequalities pass from bulk matter to the boundary?\\\large Particles, free fields and the size of the bulk regions}
+\author{Arhan Canli\\[2pt]\small Quantavane\\\small\texttt{arhan@quantavane.com}}
+\date{Preprint, version 1.0, 24 December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Akers, Hern\'andez-Cuenca and Rath conjectured: if the entropies of bulk matter obey all $n$-party holographic inequalities, then so do the boundary entropies, which are minima of area plus bulk entropy. In the graph model, where matter sits on sites that are never divided, this is true for $n\le4$ and false for $n=5$ (Yifeng Li) and for every $n\ge5$. Here the matter lives in space. For every $n\ge5$ we give states of $n+2$ particles on a hyperbolic disc that obey all $n$-party inequalities exactly for all bulk regions that divide no wave function, and up to a constant for all measurable regions. The boundary violates a toric inequality by $\nu\log p$, for every integer $\nu$ up to a constant over $G$. For $n\le4$ an error in the bulk passes to the boundary with factor one. For a free scalar field on AdS$_3$ we give pure states that are the vacuum outside $n+2$ balls and obey all $n$-party inequalities for regions that cut no ball and contain at least one, if a number of the vacuum is bounded. If the formula of Faulkner, Lewkowycz and Maldacena holds for them and the vacuum correlations of separated regions are finite, the boundary violates the toric inequality at order $G^0$ by any given amount, also for intervals at different times; with at most $n+1$ entangled balls this is impossible. With no condition on the matter exactly the linear inequalities of all quantum states hold on the boundary, as Akers, Hern\'andez-Cuenca and Rath expected. The conjecture for arbitrary bulk regions, without error, is not refuted here: our particles do not satisfy its hypothesis, and for the field we do not treat regions that cut the balls.
+\end{abstract}
+
+\section{Introduction}
+\subsection{The question, and which form of it is answered}
+In a theory of gravity with a holographic boundary the entropy of a boundary region is the least value of area$/4G$ plus the entropy of the matter in the region behind the surface. Areas alone obey the holographic inequalities: subadditivity, monogamy of mutual information, and further ones from five parties on \cite{HHM,B,HC}. Matter can break them. Akers, Hern\'andez-Cuenca and Rath \cite[Section~5]{AHR} conjecture:
+\begin{quote}``If the complete set of $n$-party HEC inequalities is satisfied in the bulk, then every $n$-party HEC inequality is satisfied on the boundary.''\end{quote}
+HEC is the holographic entropy cone. ``Satisfied in the bulk'' can mean different things. In \cite{AHR} the bulk entropies have to obey the inequalities ``for arbitrary subregions''. The proofs there use only the regions into which the minimal surfaces divide the slice, and in \cite{AMM} the hypothesis is stated for these. One can also allow an error. The answer depends on the reading. For $n\le4$ it is positive if monogamy holds in the bulk for all regions of finite perimeter, also with an error (Theorem~\ref{part}(b)), and for our states of a free field, up to a constant that does not depend on the state, already if it holds for the unions of cells between the surfaces (Theorem~\ref{field}(b)). For $n\ge5$ this paper shows:
+
+\begin{table}[h]\centering\small
+\begin{tabular}{@{}>{\raggedright}p{5.3cm}>{\raggedright}p{5cm}>{\raggedright\arraybackslash}p{5.3cm}@{}}\toprule
+The $n$-party inequalities hold in the bulk \dots & Particles (Theorem \ref{part}) & Free scalar on AdS$_3$ (Theorem \ref{field}, under two hypotheses)\\\midrule
+exactly, for all regions that divide no support of the matter & \textbf{not sufficient}, for small $G$; this includes all unions of the cells between the surfaces & \textbf{not sufficient}, for regions that contain a ball and leave one outside, with a bounded vacuum term\\
+exactly, for a given finite list of $n$-tuples of open sets at positive distances & \textbf{not sufficient} & \textbf{not sufficient}, if the vacuum terms are finite\\
+up to a constant error, for all measurable regions & \textbf{not sufficient}; the violation reaches order $1/G$ & not decided: regions that cut the balls\\
+exactly, for arbitrary subregions (the reading of \cite{AHR}) & \textbf{not decided}; false hypothesis for all states as in Theorem \ref{part}(c) & \textbf{not decided}\\\bottomrule
+\end{tabular}
+\caption{Which hypotheses in the bulk imply all $n$-party inequalities on the boundary, for $n\ge5$.}\label{read}
+\end{table}
+
+So we do not refute the conjecture for arbitrary subregions. We show that for particles no hypothesis in the first three rows is sufficient, and for the field none in the first two, under the hypotheses of Section~\ref{fieldsec}. The states depend on $n$. They obey the $n$-party inequalities, and they violate an $(n+1)$-party inequality already in the bulk.
+
+\subsection{The simplest cases}\label{simple}
+The following cases show what is needed for a violation. We speak of balls that contain matter, one in each cell between the surfaces, and of small $G$, so that no minimal surface cuts a ball.
+\begin{itemize}\setlength{\itemsep}{1pt}
+\item \emph{Two or three entangled balls never cause a violation}, however strong the entanglement is. The entropies of a pure state on sites $u,v,w$ are $S(u)=\frac12I(u{:}v)+\frac12I(u{:}w)$, and so on, that is, a sum of Bell pairs with weights $\ge0$. Bell pairs are edges of a graph, and with them the boundary entropies still are minimal cuts.
+\item \emph{Four balls in a GHZ state} can violate monogamy on the boundary \cite[Section~4.3]{AEPU}, \cite[Proposition~1]{AHR}. But they violate it in the bulk as well, so they say nothing about the conjecture.
+\item \emph{At most $n+1$ entangled balls}, with all $n$-party inequalities in the bulk: the violation on the boundary is bounded, whatever the state is (Theorem~\ref{field}(c)). \emph{With $n+2$ balls} it can be made as large as one likes if $n\ge5$. For $n=5$ these are seven separate systems.
+\item \emph{A fixed state and $G\to0$.} Each entropy grows like $1/G$; in the toric inequality these terms cancel exactly, for an open set of boundary regions, and a finite violation remains. Where the terms of order $1/G$ do not cancel, their sum is positive and there is no violation for small $G$. So nothing is violated at leading order. ``By any given amount'' means: for every $M$ there is a state, and then $G\to0$. At fixed $G$ the violation is at most a constant over $G$ (Section~\ref{partsec}).
+\end{itemize}
+
+\subsection{Credit}
+The conjecture is due to Akers, Hern\'andez-Cuenca and Rath \cite{AHR}, the question for one inequality to Akers, Engelhardt, Penington and Usatyuk \cite{AEPU}. Yifeng Li \cite{Li} refuted the conjecture before us, in the graph model for $n=5$. The entropy tables that we use are those of our earlier paper \cite{C}, which treats every $n\ge5$ in the graph model; its proof uses Li's step that two of the $n+2$ sites get the same label. The inequality that fails is a toric inequality of Czech, Shuai, Wang and Zhang \cite{CSWZ}. That a GHZ state distributed over distant entanglement wedges violates monogamy at order $G^0$, with areas that saturate the inequality, was shown in \cite[Section~4.3]{AEPU} and \cite[Proposition~1]{AHR}; our boundary configuration extends this mechanism to connected wedges. Theorem~\ref{part}(b), with the constant one, is a remark on identity (4.12) of \cite{AHR}. Theorem~\ref{all} proves an expectation of \cite[p.~3]{AHR}: with arbitrary matter there are ``no entropy constraints on the boundary quantum state other than the universal ones'', and the cone of the boundary entropies should ``coincide with the general quantum cone''. The step that removes one site there is the entanglement of assistance with several helpers: Smolin, Verstraete and Winter \cite{SVW}, and for all cuts between two parties at once Horodecki, Oppenheim and Winter \cite[eq.~(59)]{HOW}; for random tensor networks with a bulk state see Hayden et al.\ \cite[Section~8]{HNQTWY}. States with prescribed values on a local algebra and unchanged values on the commutant of a slightly larger one exist by the strong local preparability of quantum field theory (Werner \cite{W}, Buchholz, Doplicher and Longo \cite{BDL}, survey by Yngvason \cite[Theorem~5]{Y}); we need an explicit one. The picture of a particle as a qubit, inside or outside of a region, is due to Castro-Alvaredo, De Fazio, Doyon and Sz\'ecs\'enyi \cite{CDDS1,CDDS2}. For free fermions in narrow strips Sokolovs \cite{So} found that monogamy fails, with the constant $3\log(4/3)$ that also occurs in Section~\ref{partsec}.
+
+\section{Tables, arcs and cells}
+\subsection{Tables}
+A \emph{table} on a finite set $V$ of sites is a function $h$ on the subsets of $V$ with $h(\emptyset)=0$ and $h(W)=h(V\setminus W)$. The entropies of a pure state on $V$ are a table. For a map $g\colon V\to V'$ the \emph{grouped} table is $h\circ g^{-1}$. An \emph{RT table} gives the minimal cuts of a finite graph with weights $\ge0$ whose vertices contain $V$. The \emph{Bell pair} $uv$ is the table that is $1$ on the sets that contain exactly one of $u,v$. Let $O$ be the label of the purifier. An \emph{$n$-party holographic inequality} is a linear inequality $Q=\sum_Xq_XS(X)\ge0$, with $X$ in the nonempty subsets of $\{1,\dots,n\}$, that holds for all RT tables on $\{1,\dots,n,O\}$. These tables form a polyhedral cone \cite{B}. A \emph{facet} is a facet inequality of this cone with coprime integer coefficients. For $n\le4$ the facets are subadditivity and monogamy, $-I_3(X{:}Y{:}Z)\ge0$ for disjoint $X,Y,Z$, where
+\[I_3(X{:}Y{:}Z)=S(X)+S(Y)+S(Z)-S(XY)-S(XZ)-S(YZ)+S(XYZ).\]
+
+Let $n\ge5$, and let $m=n$, $f=1$ for odd $n$ and $m=n-1$, $f=2$ for even $n$. Put $\ell=m-2$, an odd number $\ge3$. Rename the labels: $a_1=O$, and $1,\dots,m$ are $a_2,a_3,e_0,\dots,e_{\ell-1}$. Let $M_c=\{e_{c+1},e_{c+3},\dots,e_{c+\ell-2}\}$ with indices modulo $\ell$. The toric inequality of type $(3,\ell)$ \cite{CSWZ} is
+\begin{equation}\label{tor}\Theta(S)=\sum_{c\in\Z_\ell}\Bigl[\sum_{i<j}S(M_c\cup\{a_i,a_j\})-\sum_iS(M_c\cup\{a_i\})\Bigr]-S(\{a_1,a_2,a_3\})\ \ge0 .\end{equation}
+We replace each set that contains $a_1=O$ by its complement and write $\Theta=\sum_X\theta_XS(X)$ with $X\subseteq\{1,\dots,m\}$. Let $P_1=\{a_2,e_0\}$ and, for even $n$, $P_2=\{a_3,e_1\}$; we call them \emph{pairs}. Let $V=\{O,1,\dots,m\}\cup\{b_1,\dots,b_f\}$. These are $n+2$ sites. For $X\subseteq\{1,\dots,m\}$ let
+\[[X]=X\cup\{b_k:P_k\subseteq X\},\qquad J(h)=\sum_X\theta_X\,h([X])\quad\text{for tables $h$ on $V$.}\]
+
+\begin{proposition}[{\cite[Theorem~9 with its proof, and Lemma~12]{C}}]\label{graph} Let $p\ge2n+4$ be a prime.
+{\rm(a)} There is a stabiliser state of finitely many qudits of dimension $p$ on the sites $V$, a product of uniform superpositions of code words, whose entropies are $S\log p$ with an integer table $S$ such that $S\circ g^{-1}$ is an RT table for every map $g\colon V\to\{1,\dots,n,O\}$. {\rm(b)} $J(S)=-1$. {\rm(c)} $\Theta$ is $0$ on all Bell pairs of labels.\end{proposition}
+In \cite{C} the site $b_k$ joins a set if it contains at least two of the three labels $\{O\}\cup P_k$; for sets without $O$ this is $P_k\subseteq X$.
+
+\subsection{Arcs and cells}\label{arcs}
+Let $A_i=[p_i,q_i]$, $1\le i\le m$, be disjoint closed arcs of a circle. For points $x,y$ at the angle $\vartheta$ let $D(x,y)=\sin(\vartheta/2)$. In the hyperbolic plane of curvature $-1$ the chord $xy$ of a disc of radius $\rho$ has the length $2\operatorname{arsinh}(\sinh\rho\,D(x,y))=2\rho+2\log D(x,y)+o(1)$ as $\rho\to\infty$, and up to cutoff terms of the two end points $2\log D(x,y)$ is the length of the complete geodesic with these ends. The two arcs of a pair form a \emph{cluster}, each other arc is a cluster of its own. We assume that there are $\sigma>0$ and $\varrho<1$ with
+\begin{itemize}\setlength{\itemsep}{0pt}
+\item[(C1)] $D\le\varrho\sigma$ for two end points in one cluster, and $D\ge\sigma$ for end points in different clusters;
+\item[(C2)] for each pair, with the ends in the order $p_y,q_y,p_z,q_z$: $D(q_y,p_z)D(p_y,q_z)<D(p_y,q_y)D(p_z,q_z)$.
+\end{itemize}
+These are open conditions. They hold for small clusters far from each other if the two arcs of a pair nearly touch.
+
+\begin{lemma}\label{match} Let $X\subseteq\{1,\dots,m\}$, and join the points $p_i$, $i\in X$, one to one with the points $q_j$, $j\in X$. The sum of $2\log D$ over the joined points has a unique minimum: $p_y$ is joined with $q_z$ and $p_z$ with $q_y$ if $y,z$ form a pair contained in $X$, and all other $p_i$ with $q_i$. For $\rho\ge\rho_0$ the same matching gives the unique minimum of the total length of the chords of a disc of radius $\rho$.\end{lemma}
+\begin{proof} Suppose that $c>0$ of the joined pairs of points connect different clusters. Then $c\ge2$, since $X$ has in each cluster as many left as right ends. Join these points inside the clusters instead. Each old term was at least $2\log\sigma$, each of the $c$ terms that replace them is at most $2\log(\varrho\sigma)$. So in a minimum $c=0$, and any other matching with $c>0$ is larger by $4\log(1/\varrho)$ at least. A single arc has one matching, a pair has two, and (C2) decides. All matchings for $X$ have $|X|$ chords, and there are finitely many; so the last statement follows from the asymptotic formula.\end{proof}
+
+The geodesics of this matching bound a region $r_X$ (Figure~\ref{fig}). Let $D_i$ be the region between $A_i$ and its geodesic, and for a pair $P_k=\{y,z\}$ let $W_k$ be the region bounded by $A_y$, $A_z$ and the geodesics $q_yp_z$ and $p_yq_z$. The components of $r_X$ are the $W_k$ with $P_k\subseteq X$ and the $D_i$ for the other $i\in X$. The curves of all $r_X$ do not cross, because the arcs, the gaps inside the pairs and the hulls of the pairs are nested or disjoint. We say that two points off the curves are in the same \emph{cell} if they are in the same regions $r_X$. There are $m+f+1=n+2$ cells: $D_i$, called cell $i$; the part of $W_k$ outside $D_y\cup D_z$, called cell $b_k$; and the rest, called cell $O$, which is not connected, since the region between the two arcs of a pair and their gap geodesic belongs to it. Up to curves, $r_X$ is the union of the cells in $[X]$.
+
+\begin{figure}[h]\centering\setlength{\unitlength}{1mm}
+\begin{picture}(120,24)
+\put(5,20){\line(1,0){110}}
+\multiput(5,20)(110,0){2}{\line(0,-1){18}}
+\put(5,2){\line(1,0){110}}
+\thicklines
+\put(12,20){\line(1,0){11}}\put(25,20){\line(1,0){11}}\put(48,20){\line(1,0){9}}\put(68,20){\line(1,0){9}}\put(102,20){\line(1,0){9}}
+\thinlines
+\qbezier(12,20)(17.5,11)(23,20)\qbezier(25,20)(30.5,11)(36,20)\qbezier(23,20)(24,18)(25,20)\qbezier(12,20)(24,-7)(36,20)
+\qbezier(48,20)(52.5,12)(57,20)\qbezier(68,20)(72.5,12)(77,20)\qbezier(102,20)(106.5,12)(111,20)
+\put(16,21.5){$a_2$}\put(29,21.5){$e_0$}\put(51,21.5){$a_3$}\put(71,21.5){$e_1$}\put(87,21.5){$\cdots$}\put(103.5,21.5){$e_{\ell-1}$}
+\put(22.6,9.6){$b_1$}\put(60,6){$O$}
+\put(87,13){\small$\cdots$}
+\end{picture}
+\caption{The cells for odd $n$, with the circle drawn as a line. The small region above the short curve between $a_2$ and $e_0$ belongs to the cell $O$. The arcs $a_2$ and $e_0$ form the pair $P_1$; the region of $\{a_2,e_0\}$ is connected and contains the cell $b_1$.}\label{fig}
+\end{figure}
+
+\begin{lemma}[every curve cancels]\label{cancel} Let $s$ be any function of the regions $D_i$, $W_k$. Then $\sum_X\theta_X\sum_Ws(W)=0$, where $W$ runs over the components of $r_X$. In particular the lengths cancel: if $\gamma_X$ denotes the curves that bound $r_X$, then $\sum_X\theta_X\,\mathrm{length}(\gamma_X)=0$. The same holds for every inequality that is $0$ on all Bell pairs in place of $\Theta$.\end{lemma}
+\begin{proof} Let $s_x$ and $s_{xy}$ be the sums of $\theta_X$ over the $X$ that contain $x$, or $x$ and $y$. Since no $X$ contains $O$, $\Theta$ is $s_x$ on the Bell pair $xO$ and $s_x+s_y-2s_{xy}$ on $xy$. By Proposition~\ref{graph}(c) all $s_x$ and $s_{xy}$ are $0$. The coefficient of $s(W_k)$ with $P_k=\{y,z\}$ is $s_{yz}$, that of $s(D_y)$ is $s_y-s_{yz}$, and that of $s(D_i)$ for $i$ in no pair is $s_i$.\end{proof}
+Inequalities that vanish on all Bell pairs are called superbalanced \cite{HHR}. Clusters of three arcs would not do: for the cluster $\{a_2,a_3,e_0\}$ the coefficient of the common component is $\frac{\ell-1}2-\frac{\ell+1}2=-1$. By the same count $J$ is not $0$ on all Bell pairs of cells: it is $2$ on $a_3b_1$ and, for even $n$, on $a_2b_2$ and $b_1b_2$, and $0$ on all others.
+
+\section{Particles}\label{partsec}
+\subsection{Setting and theorem}
+$\Sigma$ is a closed disc of radius $\rho$ in the hyperbolic plane of curvature $-1$, and $\F(R)$ is the bosonic or fermionic Fock space over $L^2(R)$; so $\F(\Sigma)=\F(R)\otimes\F(\Sigma\setminus R)$ for measurable $R\subseteq\Sigma$. For a unit vector $\Psi\in\F(\Sigma)$ let $S_\Psi(R)$ be the entropy (natural logarithm) of its restriction to $\F(R)$. For fermions we use only states that commute with the parity of the particle number. Let $A_1,\dots,A_m\subset\partial\Sigma$ be disjoint closed arcs and $A_i=\emptyset$ for $m<i\le n$. A set $r\subseteq\Sigma$ of finite perimeter is \emph{admissible} for $X\subseteq\{1,\dots,n\}$ if its trace on $\partial\Sigma$ is $\bigcup_{i\in X}A_i$ up to null sets. For $G>0$ let
+\[S_{\Psi,G}(X)=\inf\Bigl\{\tfrac1{4G}\Per(r)+S_\Psi(r)\,:\,r\text{ admissible for }X\Bigr\},\]
+where $\Per(r)$ is the perimeter in the interior of $\Sigma$. For disjoint measurable $R_1,\dots,R_n\subseteq\Sigma$ let $Q(\Psi;R)=\sum_Xq_XS_\Psi(\bigcup_{i\in X}R_i)$.
+
+\begin{theorem}\label{part} {\rm(a)} Let $n\ge5$, $m$ as above, and let $p\ge2n+4$ be a prime. There are a radius $\rho$, arcs $A_1,\dots,A_m$, disjoint closed discs $B_v$, $v\in V$, in the interior of $\Sigma$, a constant $c_n$ that depends on $n$ only and a constant $\kappa>0$ that does not depend on $G$, such that for every $G>0$ and every integer $0\le\nu\le\kappa/G$ there is a unit vector $\Psi$, with exactly one particle in each of the $n+2$ discs $B_v$ and no others, for which
+\begin{itemize}\setlength{\itemsep}{0pt}
+\item[{\rm(i)}] $Q(\Psi;R)\ge0$ for every facet $Q$ and all disjoint measurable $R_1,\dots,R_n$ such that each $B_v$ lies, up to null sets, in one $R_i$ or outside their union;
+\item[{\rm(ii)}] $Q(\Psi;R)\ge-c_n$ for every facet $Q$ and all disjoint measurable $R_1,\dots,R_n$;
+\item[{\rm(iii)}] $\Theta(S_{\Psi,G})=-\nu\log p$.
+\end{itemize}
+{\rm(b)} Let $n\le4$, $\eps\ge0$, $G>0$, let $A_1,\dots,A_n\subset\partial\Sigma$ be any disjoint finite unions of arcs, and let $\Psi$ have finite entropies on all sets of finite perimeter. If $I_3(R_1{:}R_2{:}R_3)\le\eps$ for $S_\Psi$ and all disjoint $R_1,R_2,R_3\subseteq\Sigma$ of finite perimeter, then every facet $Q$ satisfies $Q(S_{\Psi,G})\ge-\eps$.
+
+{\rm(c)} The error in {\rm(ii)} cannot be removed. Let $\mathfrak h\subset L^2(\Sigma)$ have finite dimension, and let $\omega$ be a normal state on the Fock space of $\mathfrak h$ with a bounded number of particles that commutes with the particle number and is not the vacuum. Then $I_3(R_1{:}R_2{:}R_3)>0$ for some disjoint open sets.
+\end{theorem}
+So for $n\ge5$ there is no constant $C$ for which ``all facets hold in the bulk up to $\eps$'' implies ``all facets hold on the boundary up to $C\eps$'': $c_n$ does not depend on $\nu$, and $\nu$ can be large if $G$ is small. In (c) the condition on the particle number is needed: a coherent state of bosons is a product for every division of space, all its entropies are $0$, and it satisfies every inequality trivially.
+
+\emph{Size.} A thin collar along $\bigcup_{i\in X}A_i$ is admissible and meets no $B_v$. So $S_{\Psi,G}(X)\le\mathrm{length}/4G$ for every $\nu$, and at fixed $G$ the violation is at most a constant over $G$. The states in (a) reach this order.
+
+\subsection{Proof of (a)}
+\emph{The state.} Take arcs with (C1), (C2), $\rho\ge\rho_0$, and in each cell $v$ a closed disc $B_v$. Let $u_v\ge0$ be a smooth radial function with support in an annulus of $B_v$ and $\int u_v^2=1$. Let $\varphi$ be the angle and $F(s)$ the $u_v^2$-mass of the concentric disc of radius $s$. The functions
+\[f_{v,k}=u_v\,e^{ik_1\varphi+2\pi ik_2F(s)},\qquad k\in\Z^2,\]
+are smooth and orthonormal, because $(\varphi/2\pi,F)$ carries $u_v^2\,dA$ to the Lebesgue measure of the unit square, and all have the density $u_v^2$. Let $\psi$ be $\nu$ copies of the state of Proposition~\ref{graph}. We restrict each site $v$ to the support of its marginal, of dimension $D_v=p^{\nu S(v)}$. Reduced states of stabiliser states are multiples of projections, so all marginals of $\psi$ have flat spectrum and those of single sites are maximally mixed. Let $\Psi$ be the state $\psi$ of $n+2$ particles in which the basis vectors of site $v$ are $D_v$ of the functions $f_{v,k}$.
+
+\begin{lemma}[a particle is a site]\label{site} Let $R_i$, $i\in\Lambda$, be a finite division of $\Sigma$ into measurable sets, and $R_X=\bigcup_{i\in X}R_i$. There is a probability measure on the maps $\phi\colon V\to\Lambda$ such that for all $X\subseteq\Lambda$
+\[S_\Psi(R_X)=\mathbb E_\phi\,S_\psi(\phi^{-1}(X))+\tau_X,\qquad 0\le\tau_X\le H(p^X)\le|V|\log2 ,\]
+where $p^X$ is the distribution of the set $\phi^{-1}(X)$. The probability of $\phi(v)\in X$ is $\int_{R_X}u_v^2$.\end{lemma}
+\begin{proof} For a region $R$ let $T_v^R\colon\C^{D_v}\to L^2(R)$ map the basis vectors to $1_Rf_{v,k}$. Let $R=R_X$, and let $\Psi_C$ be the part of $\Psi$ in which exactly the particles of $C\subseteq V$ are in $R$. Different $C$ are orthogonal in both factors, since the $B_v$ are disjoint. So the reduced state is $\bigoplus_Cp_C\rho_C$ and $S_\Psi(R)=H(p)+\sum_Cp_CS(\rho_C)$. Put $T_C=\bigotimes_{v\in C}T_v^R$. Then $p_C\rho_C=T_C\tr_{V\setminus C}[(1\otimes Z)\psi\psi^*]T_C^*$ with $0\le Z\le1$, hence $p_C\rho_C\le T_C\psi_CT_C^*$, where $\psi_C$ is the marginal. Its spectrum is flat with rank $e^{S_\psi(C)}$. So the norm of $\rho_C$ is at most $e^{-S_\psi(C)}/p_C$, and $S(\rho_C)\ge S_\psi(C)+\log p_C$. The rank of $\rho_C$ is at most the Schmidt rank $e^{S_\psi(C)}$, so $S(\rho_C)\le S_\psi(C)$. The sum gives the bounds with $\tau_X\le H(p)$. Let $\phi$ have the probability $\|\bigotimes_vT_v^{R_{\phi(v)}}\psi\|^2$. The ranges of the $T_v^{R_i}$ for different $i$ are orthogonal and $T_v^{R_X}=\sum_{i\in X}T_v^{R_i}$, so $p_C$ is the probability of $\phi^{-1}(X)=C$. The marginal at $v$ is maximally mixed, so $v$ is in $R_X$ with probability $D_v^{-1}\sum_k\int_{R_X}|f_{v,k}|^2$.\end{proof}
+
+\emph{Proof of {\rm(i)} and {\rm(ii)}.} Let $\Lambda=\{1,\dots,n,O\}$ and $R_O$ the rest of $\Sigma$. By Lemma~\ref{site} the table $X\mapsto S_\Psi(R_X)$ is a convex combination of the grouped tables $\nu\log p\;S\circ\phi^{-1}$, which are RT tables by Proposition~\ref{graph}(a), plus the terms $\tau_X$. So (ii) holds with $c_n=(n+2)\log2$ times the largest sum of $|q_X|$ over the negative coefficients of a facet. If no $B_v$ is divided, $\phi$ is fixed and all $\tau_X$ are $0$. This is (i).
+
+\begin{lemma}[linear penalty]\label{pen} There is $c>0$ such that for all $X$ and all $r$ admissible for $X$
+\[\Per(r)-\Per(r_X)\ge c\,q(r),\qquad q(r)=\sum_vq_v(r),\quad q_v(r)=\int_{B_v\cap(r\triangle r_X)}u_v^2 .\]\end{lemma}
+\begin{proof} \emph{The relaxed problem.} Extend each set $r\subseteq\Sigma$ outside $\Sigma$ by the radial cone $E_X$ over $\bigcup_{i\in X}A_i$, and let $L(r)$ be the perimeter of $r\cup E_X$ in a larger open disc, without the radial sides. $L$ is lower semicontinuous in $L^1$. It is $\Per(r)$ plus the length of the part of the circle on which the trace of $r$ is not $\bigcup_{i\in X}A_i$. The corresponding oriented boundary in the closed disc is a sum of simple curves, and those that are not closed join the points $p_i$ with the points $q_j$, $i,j\in X$ \cite[4.2.25]{Fe}. Each is at least as long as its chord, with equality only for the chord. So by Lemma~\ref{match} $r_X$ is the only minimiser of $L$, up to null sets. Let $d>0$ be smaller than the distances of the $B_v$ from the curves and from $\partial\Sigma$. By compactness and uniqueness
+\[\delta=\inf\{L(r)-L(r_X):|r\triangle r_X|\ge\pi d^2/16\}>0 .\]
+If $|r\triangle r_X|\ge\pi d^2/16$, the claim holds with $c\le\delta/(n+2)$.
+
+\emph{Near $r_X$.} Let $|r\triangle r_X|<\pi d^2/16$, fix $v$, and let $B^t$ be the open disc of all points at distance less than $t$ from $B_v$, $0<t<d$. It lies in the cell $v$. Let $N=r\triangle r_X$ and $\mu(t)=|N\cap B^t|$, $\mu(0)=|N\cap B_v|$. If the cell is outside of $r_X$, take $B^t$ away from $r$; otherwise add it to $r$. The new set is admissible, so its perimeter is at least $\Per(r_X)$. For almost every $t$ this gives $\Delta:=\Per(r)-\Per(r_X)\ge\Per(N;B^t)-\mu'(t)$. The isoperimetric inequality of the hyperbolic plane, $P^2\ge4\pi|\cdot|$, gives $\Per(N;B^t)+\mu'(t)\ge\sqrt{4\pi\mu(t)}$. So
+\[\Delta\ge\sqrt{4\pi\mu(t)}-2\mu'(t)\qquad\text{for almost every }t\in(0,d).\]
+Suppose $\mu(0)>0$ and $\Delta<\sqrt{\pi\mu(0)}$. Since $\mu(t)\ge\mu(0)$, we get $2\mu'\ge\sqrt{\pi\mu}$, so $(\sqrt\mu)'\ge\sqrt\pi/4$ and $\mu(d)>\pi d^2/16$, a contradiction. Hence $\Delta\ge\sqrt{\pi\mu(0)}\ge\sqrt{\pi/|B_v|}\;\mu(0)\ge\sqrt{\pi/|B_v|}\;q_v(r)/\sup u_v^2$. This holds for each of the $n+2$ sites $v$.\end{proof}
+
+\emph{Proof of {\rm(iii)}.} Let $r$ be admissible for $X\subseteq\{1,\dots,m\}$ and $C$ the random set of particles in $r$. By subadditivity and the Araki--Lieb inequality $|S_\psi(C)-S_\psi([X])|\le\sum_vS_\psi(v)$, where $v$ runs over the sites on the wrong side, that is, in exactly one of $C$ and $[X]$. By Lemma~\ref{site} $v$ is on the wrong side with probability $q_v(r)$. Let $s=\max_vS(v)$. With Lemmas~\ref{site} and \ref{pen}
+\[\frac{\Per(r)}{4G}+S_\Psi(r)\ \ge\ \frac{\Per(r_X)}{4G}+\nu S([X])\log p+q(r)\Bigl(\frac c{4G}-\nu s\log p\Bigr).\]
+Let $\kappa=c/(4s\log p)$. For $\nu\le\kappa/G$ the last term is $\ge0$. For $r=r_X$ no $B_v$ is divided and there is equality. So $S_{\Psi,G}(X)=\Per(r_X)/4G+\nu S([X])\log p$ for all $X$. The lengths cancel by Lemma~\ref{cancel}, and $\Theta(S_{\Psi,G})=\nu J(S)\log p=-\nu\log p$. \hfill$\square$
+
+\subsection{Proof of (b) and (c)}
+(b) For subadditivity, $S(X)+S(Y)\ge S(X\cup Y)$ and $S(X)+S(X\cup Y)\ge S(Y)$, use unions and differences of near-minimal regions, and the same inequalities and strong subadditivity (SSA) for $S_\Psi$. Let $X,Y,Z$ be disjoint sets of parties, and let $a,b,c$ be admissible regions for $X\cup Y$, $Y\cup Z$, $Z\cup X$ whose values are within $\delta$ of the infimum. Put
+\begin{equation}\label{reg}x=(a\cap c)\setminus b,\quad y=(a\cap b)\setminus c,\quad z=(b\cap c)\setminus a,\quad g=a\cap b\cap c,\quad T=x\cup y\cup z\cup g .\end{equation}
+The sets $x,y,z$ and $a\cup b\cup c$ are admissible for $X,Y,Z$ and $X\cup Y\cup Z$. Their perimeters have at most the sum $\Per(a)+\Per(b)+\Per(c)$: if two points differ in $j$ of the sets $a,b,c$, they differ in at most $j$ of the four sets $x,y,z,a\cup b\cup c$; for sets of finite perimeter use the structure of Caccioppoli partitions \cite[Theorem~4.17]{AFP}. For the entropies, SSA gives
+\[S(a)+S(T)\ge S(xyg)+S(T\cup a),\quad S(b)+S(T\cup a)\ge S(yzg)+S(T\cup a\cup b),\quad S(c)+S(T\cup a\cup b)\ge S(xzg)+S(a\cup b\cup c)\]
+and $S(yzg)+S(xg)\ge S(yz)+S(x)$. The sum of these four inequalities and of $-I_3(xg:y:z)\ge-\eps$ is
+\begin{equation}\label{four}S(a)+S(b)+S(c)\ \ge\ S(x)+S(y)+S(z)+S(a\cup b\cup c)-\eps .\end{equation}
+This is \cite[(4.12)]{AHR} with an error. So $-I_3(X{:}Y{:}Z)\ge-\eps-3\delta$ on the boundary, for every $\delta>0$. For $n\le4$ there are no other facets.
+
+(c) Let $\gamma$ be the one-particle density matrix, of finite rank, with density $n(x)$, which is not $0$ almost everywhere. Let $B$ be a set of small measure $v$ on which the functions of an orthonormal basis $(f_i)$ of $\mathfrak h$ are bounded by a constant and $n\ge1/$constant. By Lyapunov's convexity theorem there are disjoint $R_1,R_2,R_3\subset B$ with $\int_{R_j}\overline{f_i}f_k=\frac14\int_B\overline{f_i}f_k$ for all $i,k$. Let $X$ be a union of $j$ of them. The reduced state on $\F(X)$ commutes with the particle number. Two or more particles are in $X$ with probability $O(v^2)$ and in a space of bounded dimension. The one-particle part is $1_X\gamma1_X$ up to $O(v^2)$ in trace norm, and its nonzero eigenvalues are those of $\gamma^{1/2}1_X\gamma^{1/2}$, that is, $\frac j4\lambda_i$, where the $\lambda_i$ belong to $B$ and have the sum $\mu=\int_Bn\ge v/$constant. With $\eta(t)=-t\log t$ we get $S(X)=\frac j4\mu+\sum_i\eta(\frac j4\lambda_i)+O(v^2\log\frac1v)$. In $I_3$ the terms that are linear in $j$ cancel, and
+\[I_3(R_1{:}R_2{:}R_3)=\mu\bigl[3\eta(\tfrac14)-3\eta(\tfrac12)+\eta(\tfrac34)\bigr]+O(v^2\log\tfrac1v)=\tfrac34\log\tfrac43\;\mu+O(v^2\log\tfrac1v)>0\]
+for small $v$; the main term is $3\log\frac43$ times the mean particle number $\mu/4$ of one $R_j$. Replace the $R_j$ by compact subsets and these by small disjoint open neighbourhoods: the states live on spaces of bounded dimension and converge in norm, so the entropies converge. \hfill$\square$
+
+\section{A free scalar field}\label{fieldsec}
+\subsection{Setting and hypotheses}
+Let $\phi$ be the free real scalar field on global AdS$_3$ (radius $1$) with $m_\phi^2>-1$ and the reflecting boundary condition of dimension $1+\sqrt{1+m_\phi^2}$. $\Omega$ is the ground state, $\Sigma$ the slice $t=0$, and $\A(R)$ the von Neumann algebra of an open $R\subseteq\Sigma$, generated by the operators $e^{i(\phi(f)+\pi(g))}$ with smooth $f,g$ of compact support in $R$.
+
+\emph{Finite quantities.} Entropies of regions are infinite here. Let $R_1,\dots,R_n$ be disjoint open sets for which $\A(\bigcup_{i\in X}R_i)$ is the tensor product of the $\A(R_i)$. The \emph{total correlation} $T_\omega(R_i:i\in X)$ is Araki's relative entropy \cite{A} of $\omega$ and the product of its restrictions to the $\A(R_i)$; in finite dimension it is $\sum_{i\in X}S(R_i)-S(R_X)$. If $Q$ is \emph{balanced}, that is, $\sum_{X\ni i}q_X=0$ for all $i$, we define
+\[Q(\omega;R)=-\sum_Xq_X\,T_\omega(R_i:i\in X).\]
+All facets except subadditivity are balanced \cite{HHR}. Subadditivity has the value $+\infty$ for two nonempty regions, and we count it as true.
+
+\emph{Bulk regions.} Let $B_v\subset\Sigma$ be finitely many disjoint closed balls and $K<\infty$; $\A(B_v)$ is the algebra of the interior. $\RK$ is the set of $n$-tuples of disjoint open sets $R_i$, some possibly empty, such that (i) no ball is cut: each lies in one $R_i$ or in the interior of the complement of all; (ii) each nonempty $R_i$ contains a ball, and so does the complement; (iii) the algebras form a tensor product, the $T_\Omega$ are finite, and $|Q(\Omega;R)|\le K$ for every balanced facet $Q$.
+
+\emph{Boundary.} $A_1,\dots,A_N$ are intervals of the boundary circle with disjoint closures for which each $\bigcup_{i\in X}A_i$ has a unique minimal system $\gamma_X$ of geodesics, with the region $r_X$. Cells are defined as in Section~\ref{arcs}, by the regions $r_X$. The balls are one in the interior of each cell. We need two hypotheses, for the boundary only:
+\begin{itemize}\setlength{\itemsep}{0pt}
+\item[(FLM)] For the fixed state $\omega$ and $G\to0$
+\[S_\omega(X)=\frac{\mathrm{length}(\gamma_X)}{4G}+\sum_c\lambda_c(\omega)+\sum_Ws_W(\omega)-T_\omega(\text{the components }W\text{ of }r_X)+o(1),\]
+where $c$ runs over the curves of $\gamma_X$ and $W$ over the components of $r_X$. Here $\lambda_c$ is the change of the length by back-reaction, with counterterms, and $s_W$ the regulated entropy of $W$; they depend on the state and on $c$ or $W$, not on $X$.
+\item[(Sep)] $T_\Omega$ of the components of $r_X$ is finite for every $X$.
+\end{itemize}
+(FLM) is the formula of Faulkner, Lewkowycz and Maldacena \cite{FLM,EW}, with the bulk entropy written in components. It is not proved, and our states have an energy that does not depend on $G$ but is large if the violation is large. In three dimensions gravitons add a number that does not depend on the state of the field; we count it as a part of $\Theta(\Omega)$ below. (Sep) is plausible, but we know no proof, not even for components at positive distance inside $\Sigma$. Hollands and Sanders \cite{HS} bound the relative entropy of entanglement, which is at most $T_\Omega$, for free fields on ultrastatic, globally hyperbolic spacetimes; for free fermions in Minkowski space the mutual information is finite \cite{X}. The same finiteness is a part of the condition (iii) on $\RK$.
+
+\begin{theorem}\label{field} Let $K,M<\infty$.
+
+{\rm(a)} Let $n\ge5$, let the arcs $A_1,\dots,A_m$ satisfy {\rm(C1)} and {\rm(C2)}, let $B_v$, $v\in V$, be closed balls, one in each of the $n+2$ cells, and $p\ge2n+4$ a prime. There is a unit vector $\Phi=\mathsf V\Omega$, $\mathsf V$ an isometry in the algebra generated by the $\A(B_v)$, such that
+\begin{itemize}\setlength{\itemsep}{0pt}
+\item[{\rm(i)}] $\Phi$ agrees with $\Omega$ on $\A(R)$ for every open $R$ that is disjoint from the balls. It is a Hadamard state of finite energy and invariant under $t\to-t$;
+\item[{\rm(ii)}] every $n$-party holographic inequality holds for $\Phi$ and every tuple in $\RK$;
+\item[{\rm(iii)}] under {\rm(FLM)} for $\Phi$ and {\rm(Sep)} $\lim_{G\to0}\Theta(S_\Phi)=\Theta(\Omega)+j\log p\le-M$, with an integer $j<0$ and the finite number $\Theta(\Omega)=-\sum_X\theta_XT_\Omega(\text{components of }r_X)$.
+\end{itemize}
+For {\rm(b)} and {\rm(c)} let $\Phi=\mathsf V\Omega$ be as in Lemma~\ref{split} with any pure state $\psi$ of qudits in the balls, one ball in each cell of $A_1,\dots,A_N$. Let {\rm(FLM)} hold for $\Phi$ and $\Omega$, and {\rm(Sep)}. Let $Q$ be a holographic inequality for $N$ parties in which every curve has the total coefficient $0$ in $\sum_Xq_X\gamma_X$ and for which $\lim_{G\to0}Q(S_\Omega)$ exists and is finite.
+
+{\rm(b)} Let $Q=-I_3(X{:}Y{:}Z)$. If monogamy holds for $\Phi$ and all triples in $\RK$, with $n=3$, that are unions of cells up to narrow corridors, and $K$ is so large that all such divisions of the cells occur, then $\lim Q(S_\Phi)\ge\lim Q(S_\Omega)-K$.
+
+{\rm(c)} Let $n\ge3$, and let $\psi$ be a product of a state on at most $n+1$ balls and states of single balls. If all $n$-party holographic inequalities hold for $\Phi$ and one tuple in $\RK$ for which $n+1$ balls, among them the entangled ones, lie in the $n$ regions and the outside, one in each, then $\lim Q(S_\Phi)\ge\lim Q(S_\Omega)-C_QK$, where $C_Q$ depends on $n$ and $Q$ only.
+\end{theorem}
+Together: in this class of states the $n$-party inequalities in the bulk give a bound on the boundary, up to a constant that does not depend on the state, if $n\le4$ or if at most $n+1$ balls are entangled; for $n\ge5$ and $n+2$ balls there is none. The order of the choices in (a) is: $K$ and $M$, then the state, then $G\to0$.
+
+\emph{Finite lists.} Let a finite list of $n$-tuples of disjoint open sets at positive distances be given, with finite vacuum terms, whose complements have interior points. The boundaries of open sets are closed and nowhere dense, so each cell, each region and each outside contains a ball that no region of the list and no $\gamma_X$ cuts. Put the state $\psi$ of the proof below on these balls, with $S$ on one ball of each cell and $U$ on all of them, and $p$ larger than twice their number. The proof of (a) gives (ii) for the list, and (iii). For particles choose the discs $B_v$ of Theorem~\ref{part}(a) in the cells so that no region of the list cuts them; then (i) applies to the whole list, and no distances are needed. So for $n\ge5$ no finite list of $n$-party inequalities in the bulk is sufficient, not even up to a constant; for the field this assumes (FLM) and (Sep).
+
+\subsection{The states}
+\begin{lemma}[splitting]\label{split} Let $\psi$ be a pure state on $\bigotimes_v\C^{D_v}$ with entropies $S_\psi$. There is an isometry $\mathsf V$ in the algebra $\mathcal N$ generated by the $\A(B_v)$ such that $\Phi=\mathsf V\Omega$ has the following properties. {\rm(1)} $\Phi=\Omega$ on the commutant of $\mathcal N$. {\rm(2)} If the $R_i$ are disjoint, cut no ball and have a tensor product of algebras, and $g(v)=i$ for $B_v\subset R_i$, then
+\[T_\Phi(R_i:i\in X)=T_\psi(X)+T_\Omega(R_i:i\in X),\qquad T_\psi(X)=\sum_{i\in X}S_\psi(g^{-1}(i))-S_\psi(g^{-1}(X)).\]
+{\rm(3)} For a type I factor $\mathcal M$ that contains the $\A(B_v)$ of some balls and commutes with those of the others, $S_\Phi(\mathcal M)=S_\Omega(\mathcal M)+S_\psi(\text{these balls})$. {\rm(4)} $\Phi$ is Hadamard and has finite energy. If $\psi$ has real coefficients, $\Phi$ is invariant under $t\to-t$.\end{lemma}
+\begin{proof} Take real smooth functions $f_v,g_v$ with support in $B_v$ and $\int f_vg_v=1$. Then $q_v=\phi(f_v)$ and $p_v=\pi(g_v)$ are a canonical pair, and the algebra $\mathcal N_v\subset\A(B_v)$ of $e^{i(sq_v+tp_v)}$ is $B(L^2(\mathbb R))$ by von Neumann's uniqueness theorem. The $\mathcal N_v$ commute. So the Hilbert space is $\bigotimes_vL^2(\mathbb R)_v\otimes\mathcal H_c$, with $\bigotimes_v\mathcal N_v$ acting on the first factors. Let $h_0,h_1,\dots$ be the Hermite functions of the mode $v$, and write $L^2(\mathbb R)_v=\C^{D_v}\otimes\mathcal K_v$ by $h_{D_vk+j}=e_j\otimes\kappa_k$. Let $U_v\colon L^2(\mathbb R)_v\to\mathcal K_v$ be the unitary map $h_k\mapsto\kappa_k$, and
+\[\mathsf V\xi=\psi\otimes\Bigl(\bigotimes_vU_v\Bigr)\xi .\]
+This is an isometry in $\bigotimes_v\mathcal N_v$. So one infinite mode makes room for the qudits, and the old state of the mode is kept.
+
+(1) $\mathsf V$ commutes with the commutant and $\mathsf V^*\mathsf V=1$. (2) $\A(R_i)$ contains the type I factor $\mathcal N_{(i)}=\bigotimes_{g(v)=i}\mathcal N_v$, so $\A(R_i)=M_i\otimes B(\mathcal K_{(i)})\otimes\mathcal B_i$, where $M_i$ is the algebra of the qudits, $\mathcal K_{(i)}=\bigotimes_{g(v)=i}\mathcal K_v$ and $\mathcal B_i=\mathcal N_{(i)}'\cap\A(R_i)$. For elements $\mathsf m,\mathsf k,\mathsf b$ of the products of these algebras over $i\in X$ we have $\mathsf V^*\mathsf m\mathsf k\mathsf b\mathsf V=\psi(\mathsf m)\,U^*\mathsf kU\,\mathsf b$, since $\mathsf b$ commutes with $\mathsf V$. So $\Phi$ is the product of $\psi$ and $\Omega\circ\alpha_X$, where $\alpha_X=\bigotimes_{i\in X}\alpha_i$ and $\alpha_i(\mathsf k\mathsf b)=U^*\mathsf kU\,\mathsf b$ is an isomorphism of $B(\mathcal K_{(i)})\otimes\mathcal B_i$ onto $\A(R_i)$. The product of the marginals has the same form. Relative entropy is additive for products and invariant under isomorphisms \cite{A}. (3) The same with $\mathcal M=\mathcal N_{(\mathcal M)}\otimes(\mathcal N_{(\mathcal M)}'\cap\mathcal M)$ in place of $\A(R_X)$.
+
+(4) Write $\phi(h)=\phi_c(h)+\sum_v(\alpha_v(h)q_v+\beta_v(h)p_v)$ for test functions $h$ on spacetime, where $\phi_c(h)$ commutes with all $\mathcal N_v$. The coefficients are integrals of $h$ against the smooth solutions with Cauchy data $g_v,f_v$. Since $\mathsf V^*\phi_c\phi_c'\mathsf V=\phi_c\phi_c'$, the two-point functions of $\Phi$ and $\Omega$ differ by finitely many terms. These contain products of the coefficients with second moments of $q_v,p_v$, and products of a coefficient with $\langle\phi_c(h)\,\mathsf V^*q_v\mathsf V\rangle_\Omega$ or the like. The operator $\mathsf V^*q_v\mathsf V$ acts on the mode $v$, with matrix elements $O(\sqrt{k+1})$ between $h_k$ and $h_{k'}$ for $|k-k'|\le1$ only, and in the Gaussian state $\Omega$ the weights of the $h_k$ decrease exponentially; so the moments are finite. Since $\Omega$ is quasifree and $\phi_c$ commutes with the mode, $\langle\phi_c(h)Y\rangle_\Omega$ is for every $Y$ of the mode a linear combination of the covariances of $\phi_c(h)$ with $q_v$ and $p_v$. These are integrals of $h$ against smooth functions, because $\Omega$ is Hadamard. So the difference of the two-point functions is smooth, and its stress tensor is smooth and vanishes on $\Sigma$ outside the balls. The time reflection is complex conjugation in the Hermite basis times an antiunitary operator of $\mathcal H_c$. It leaves $\Omega$ invariant, and commutes with $\mathsf V$ if $\psi$ is real.\end{proof}
+
+\begin{lemma}\label{star} For $Y\subset V$, $|Y|\ge2$, $c\in V\setminus Y$, let $\mathrm{St}(Y;c)$ be the RT table of the star with weights $1$ on $Y$ and $|Y|-1$ on $c$, and let $U$ be the sum of all Bell pairs on $V$ and all $\mathrm{St}(Y;c)$. Let $g$ map $V$ onto a set $\Lambda$ of labels, and let $Q$ be a holographic inequality with integer coefficients that is not identically $0$ on tables on $\Lambda$. Then $Q(U\circ g^{-1})\ge1$.\end{lemma}
+\begin{proof} $F(h)=Q(h\circ g^{-1})$ is a linear form on tables on $V$. It is not $0$, since $g$ is onto. On each summand of $U$ it is an integer $\ge0$, since grouped RT tables are RT tables. If all these integers were $0$, then for $c\in V$ and $\emptyset\ne Y\subseteq V\setminus\{c\}$ the form $F$ would vanish on the table that is $1$ on the sets that separate $Y$ from $c$ and $0$ on all others, because this table is the sum of the Bell pairs $uc$, $u\in Y$, minus $\mathrm{St}(Y;c)$ (for $|Y|\ge2$). So for every $c$ the sums of the coefficients of $F$ over the sets that contain $Y$ and not $c$ vanish, and by M\"obius inversion $F=0$.\end{proof}
+
+\subsection{Proof of Theorem \ref{field}}
+(a) Choose an integer $\kappa_0$ with $\kappa_0\log p\ge K$ and then an integer $\nu\ge0$. Let $\psi$ be the stabiliser state with the table $h=(\nu S+\kappa_0U)\log p$. The stars are states of Reed--Solomon codes, as in \cite{C}, since their total weight $2|Y|-1\le2n+1$ is at most $p$; $\psi$ has real coefficients. Let $\Phi$ be the state of Lemma~\ref{split}. This gives (i).
+
+(ii) It is enough to consider a balanced facet $Q$ and a tuple in $\RK$. Let $g(v)=i$ if $B_v\subset R_i$ and $g(v)=O$ if $B_v$ is outside. By condition (ii) of $\RK$ $g$ maps $V$ onto the set $\Lambda$ of $O$ and the labels of the nonempty regions. By Lemma~\ref{split}(2) and since $Q$ is balanced,
+\[Q(\Phi;R)=Q(h\circ g^{-1})+Q(\Omega;R).\]
+If $Q$ is identically $0$ on tables on $\Lambda$, then $Q(\Phi;R)=0$. Otherwise the first term is at least $\nu\log p\;Q(S\circ g^{-1})+\kappa_0\log p\ge\kappa_0\log p\ge K$ by Proposition~\ref{graph}(a) and Lemma~\ref{star}, and the second is at least $-K$.
+
+(iii) Insert (FLM) in $\Theta$. By Lemma~\ref{cancel} the terms with the lengths, the $\lambda_c$ and the $s_W$ are $0$. By Lemma~\ref{split}(2) $T_\Phi=T_\psi+T_\Omega$ for the components of $r_X$. In $T_\psi$ the entropies of single components cancel, again by Lemma~\ref{cancel}. What remains is
+\[\lim_{G\to0}\Theta(S_\Phi)=\Theta(\Omega)+\sum_X\theta_Xh([X])=\Theta(\Omega)+J(\nu S+\kappa_0U)\log p=\Theta(\Omega)+(-\nu+\kappa_0J(U))\log p .\]
+$J(U)$ and $\Theta(\Omega)$ do not depend on $\nu$. Choose $\nu$ large.
+
+(b), (c) By Lemma~\ref{split}(3), with the same regulator for both states, $s_W(\Phi)=s_W(\Omega)+S_\psi(\text{balls in }W)$. The lengths and the $\lambda_c$ cancel by hypothesis, for each state. So by Lemma~\ref{split}(2)
+\begin{equation}\label{diff}\lim_{G\to0}Q(S_\Phi)-\lim_{G\to0}Q(S_\Omega)=\sum_Xq_X\,S_\psi(\text{cells in }r_X).\end{equation}
+(The $s_W$ need not cancel: curves can cancel although the components do not.)
+
+(b) Let $a,b,c$ be the regions $r_{X\cup Y},r_{Y\cup Z},r_{Z\cup X}$ and define $x,y,z,g$ by (\ref{reg}). They are unions of cells. The lengths of $x,y,z,a\cup b\cup c$ have at most the sum of those of $a,b,c$. Since the lengths cancel in $Q$, there is equality, and by uniqueness these regions are $r_X,r_Y,r_Z,r_{X\cup Y\cup Z}$. Monogamy for $\Phi$ and the triple $x\cup g,y,z$, with corridors, gives $-I_3\ge-K$ for the entropies $S_\psi$ of these unions of cells, by Lemma~\ref{split}(2). If one of the three or the outside is empty, $I_3=0$ for $S_\psi$. Now (\ref{four}) for $S_\psi$ with $\eps=K$ is the claim.
+
+(c) By Lemma~\ref{split}(2) the hypothesis gives $F(S_\psi)\ge-K$ for every balanced facet $F$, with the $n+1$ balls as labels. The facets that are not balanced hold for $S_\psi$. By Hoffman's lemma \cite{H} there is a table $S'$ in the cone with $|S_\psi-S'|\le C_nK$. It is an RT table; the other balls get entropy $0$. Take a graph for $S'$ and add $t$ times the graph of the cells, with the lengths of the contacts, up to a small cutoff, as weights and the boundary intervals as terminals. For large $t$ its minimal cut for $X$ is $t\,\mathrm{length}(\gamma_X)+S'(\text{cells in }r_X)$, because $\gamma_X$ is the unique minimum. This is an RT table, and in $Q$ the lengths cancel. So $\sum_Xq_XS'(\text{cells in }r_X)\ge0$, and (\ref{diff}) is at least $-C_nK\sum_X|q_X|$. \hfill$\square$
+
+\section{No condition on the matter}
+\begin{theorem}\label{all} For a linear inequality $Q=\sum_Xq_XS(X)\ge0$, $\emptyset\ne X\subseteq\{1,\dots,n\}$, the following are equivalent.
+{\rm(1)} $Q$ holds for the entropies of all $n$-party quantum states of finite dimension.
+{\rm(2)} $Q(H)\ge0$ for $H(X)=\min_{W\subseteq V}[S_\psi(W)+\cut(W\cup X)]$, for every finite graph with weights $\ge0$ on $V\cup\{1,\dots,n,O\}$ and every pure state $\psi$ on the sites $V$.
+{\rm(3)} $Q(S_{\Psi,G})\ge0$ for every finite union $\Sigma$ of closed hyperbolic discs, every division of $\partial\Sigma$ into finitely many arcs with labels in $\{1,\dots,n,O\}$, every $G>0$ and every unit vector $\Psi\in\F(\Sigma)$ with finite entropies on sets of finite perimeter.\end{theorem}
+So strong subadditivity and all other linear inequalities for quantum entropies hold on the boundary for all matter in these settings, and no further linear inequality does, for example not monogamy.
+
+\begin{proof} Let $\mathcal C_M$ be the closure of the set of the tables $S_\psi/k$, $\psi$ a pure state of finite dimension on the sites $M$, $k=1,2,\dots$; it is a closed convex cone.
+
+\emph{One site is removed} \cite[eq.~(59)]{HOW}: if $S\in\mathcal C_M$ and $v\in M$, then $T(X)=\min\{S(X),S(X\cup v)\}$, $X\subseteq M'=M\setminus v$, is in $\mathcal C_{M'}$. By continuity let $S=S_\psi$, with $S(v)>0$, since otherwise $T=S$. Take $\Psi=\psi^{\otimes k}$, restrict the $k$ copies of $v$ to the support of the marginal, of dimension $D$, and let $\Psi_u=D^{1/2}\langle u|\Psi$ for a random unit vector $u$ there. The mean of $\|\Psi_u\|^2$ is $1$, and that of $\|\Psi_u\|^4$ is $\frac D{D+1}(1+(\tr\rho_v^2)^k)\to1$. Fix $X$, not $\emptyset$ or $M'$, put $Y=M'\setminus X$, so $S(Y)=S(X\cup v)$, and let $P_X,P_Y$ be the projections on the typical subspaces of $\rho_X^{\otimes k},\rho_Y^{\otimes k}$ for $\delta>0$. Then $\Psi'=P_XP_Y\Psi$ is exponentially close to $\Psi$, and so is $\Psi'_u=P_XP_Y\Psi_u$ to $\Psi_u$ in the mean. Let $\sigma$ be the reduced state of $\Psi_u'$ on $X$. Its rank is at most that of $P_X$ and that of $P_Y$, so at most $e^{k(\min\{S(X),S(Y)\}+\delta)}$. From $\mathbb E|u\rangle\langle u|^{\otimes2}=(1+\mathrm{swap})/D(D+1)$ we get
+\[\mathbb E\tr\sigma^2=\tfrac D{D+1}\bigl[\tr(\Psi'_X)^2+\tr(\Psi'_Y)^2\bigr]\le2e^{-k(\min\{S(X),S(Y)\}-\delta)},\]
+where $\Psi'_X\le P_X\rho_X^{\otimes k}P_X$ is the marginal, and the same for $Y$. By Markov's inequality one $u$ satisfies all these bounds for all $X$ at once, up to a constant factor. Then the entropy of the normalised $\Psi'_u$ on $X$ is $k\min\{S(X),S(Y)\}$ up to $k\delta+$ constant, and by Fannes' inequality so is that of $\Psi_u$. Let $k\to\infty$, then $\delta\to0$.
+
+(1)$\Rightarrow$(2): $S_\psi$ plus the edges, as Bell pairs, is in $\mathcal C_{V\cup\{1,\dots,n,O\}}$. Removing all sites of $V$ gives $H\in\mathcal C_{\{1,\dots,n,O\}}$.
+
+(2)$\Rightarrow$(3): Let $\delta>0$. For each $X$ with $q_X>0$ choose an admissible region within $\delta$ of the infimum, and an admissible region for each label. They cut $\Sigma$ into finitely many cells. These are the sites of a graph with weights area$/4G$ of the contacts, and with heavy edges to the labels whose arcs they meet. Its table satisfies $H(X)\le S_{\Psi,G}(X)+\delta$ if $q_X>0$ and $H(X)\ge S_{\Psi,G}(X)$ for all $X$; the details are in \cite[Proposition~8]{C}. The state of the cells has finite entropies. It is a limit of states of finite dimension with convergence of all entropies: compress every factor by finite projections; the $k$-th eigenvalue of a reduced state does not increase, and dominated convergence applies. So $Q(H)\ge0$ by (2) and $Q(S_{\Psi,G})\ge-\delta\sum_X|q_X|$.
+
+(3)$\Rightarrow$(1): Let $\psi$ be a pure state on $\{1,\dots,n,O\}$ with $Q(S_\psi)<0$. Let $\Sigma$ have $n+1$ components, one for each label $v$, whose whole circle belongs to $v$. Put one particle into each component, with orthonormal functions as basis vectors of the factor $v$ of $\psi$. The union of the components in $X$ is admissible and has no boundary inside $\Sigma$, so $S_{\Psi,G}(X)\le S_\psi(X)$. Let $r_G$ be admissible for $X$ within $G$ of the infimum. Then $\Per(r_G)=O(G)$. In the components of $X$ the complement of $r_G$ has trace $0$ on the circle, in the others $r_G$ has, so by the isoperimetric inequality the areas of these parts tend to $0$. Hence the state on $r_G$ converges in norm to $\psi$ on $X$, in spaces of bounded dimension, and $S_{\Psi,G}(X)\to S_\psi(X)$ as $G\to0$. So $Q(S_{\Psi,G})<0$ for small $G$.\end{proof}
+
+\section{Regions at different times}
+Let the $A_i$ be intervals of a closed spacelike curve on the boundary cylinder of AdS$_3$, with coordinates $u=\vartheta+t$, $w=\vartheta-t$, and let $D(x,y)=|\sin\frac{\Delta u}2\sin\frac{\Delta w}2|^{1/2}$. Up to cutoff terms the geodesic between spacelike separated points has the length $2\log D$, and at equal times $D$ is as in Section~\ref{arcs}. Now (FLM) means the formula with the extremal surfaces of Hubeny, Rangamani and Takayanagi \cite{HRT}.
+
+\begin{theorem}\label{time} Theorem~\ref{field}(a) holds for all intervals with {\rm(C1)} and {\rm(C2)} on such a curve, except the invariance under $t\to-t$. In {\rm(ii)} the $R_i$ can be replaced by causally complete, pairwise spacelike separated regions, with the conditions of $\RK$ for the double cones over the balls. The conditions on the intervals are open, and the clusters can have different times and boosts.\end{theorem}
+\begin{proof} Every extremal surface for $\bigcup_{i\in X}A_i$ consists of geodesics that join left and right ends, so Lemma~\ref{match} selects the shortest one that can occur. The arcs, the gaps inside the pairs and the hulls of the pairs are nested or disjoint. In pure AdS$_3$ the entanglement wedges of nested intervals are nested and those of disjoint intervals are spacelike to each other. So all geodesics of Lemma~\ref{match} lie on one achronal slice, the regions $D_i$ and $W_k$ exist on it, and the minimum is homologous to $\bigcup_{i\in X}A_i$. The cells are parts of this slice; take the balls on smooth spacelike pieces inside the cells. Lemma~\ref{cancel} counts coefficients only, and Lemma~\ref{split} uses only that the algebras of the balls commute and are contained in those of the regions.\end{proof}
+\emph{Other metrics.} The step from the cells to the violation does not use the metric. If in some asymptotically AdS$_3$ spacetime the extremal surfaces have the pattern of Section~\ref{arcs}, with the same curve for a component in every $X$, and if (FLM) and (Sep) hold for a reference state in place of $\Omega$, then the toric inequality fails in the same way. For small changes of the metric, also time-dependent ones, we expect this pattern to be stable. But a proof has to show that no other extremal surface has the same length, and we take this uniqueness as a hypothesis; we claim no theorem here.
+
+\section{Limits}
+\begin{itemize}\setlength{\itemsep}{1pt}
+\item \emph{Arbitrary subregions.} The conjecture for arbitrary subregions is not refuted. The particles of Theorem~\ref{part}(a) violate monogamy, by a bounded amount, for some small regions inside the wave functions (Theorem~\ref{part}(c)). The states of Theorem~\ref{field} are the vacuum outside the balls, and for the vacuum of a free scalar in three dimensions $I_3>0$ for three distant discs, by the leading term and lattice computations of \cite{ABC}, which are not a mathematical proof. So they probably do not satisfy the hypothesis for arbitrary regions either. We do not treat regions that cut the balls, and we separate regions that touch by corridors.
+\item \emph{Other fields.} Whether a state of a free field can obey monogamy for all regions depends on the field and the dimension. For the massless Dirac fermion in $1+1$ dimensions the mutual information of intervals in the vacuum is extensive \cite{CH,LX}. So $I_3=0$ for all intervals, and monogamy holds with equality. We leave the question open for the scalar field in bulk dimension three and higher.
+\item \emph{Gravity.} $S_{\Psi,G}$ is a functional on one slice, and the particles have no dynamics and no back-reaction. In a theory with dynamics $\nu$ of order $1/G$ would need large wave numbers, and the energy would limit $\nu$ earlier; we make no estimate. Theorem~\ref{field} assumes (FLM). We do not claim that a holographic conformal field theory violates a holographic inequality.
+\item \emph{Sufficient conditions} are not touched: all holographic inequalities pass together if the bulk obeys them for every number of parties \cite{AHR}, and they hold for matter with positive, extensive mutual information \cite{AMM}.
+\end{itemize}
+
+\section*{How each statement is proved}
+{\small\begin{tabular}{@{}>{\raggedright}p{4.6cm}>{\raggedright}p{6.3cm}>{\raggedright\arraybackslash}p{4.8cm}@{}}\toprule
+Statement & Proof & Program (a test, not a part of the proof)\\\midrule
+Proposition \ref{graph} & quoted from \cite{C}; for tables also in Lean~4 there & see \cite{C}\\
+Lemmas \ref{match}, \ref{cancel}, \ref{star} & by hand & \texttt{check\_curves.py}\\
+Theorem \ref{part}, Lemma \ref{site} & by hand; uses Proposition \ref{graph}, for (b) \cite{AFP} & \texttt{check\_particles.py}\\
+Lemma \ref{pen}, Theorem \ref{part}(iii) & by hand; uses \cite{Fe} & none\\
+Theorem \ref{field}(ii), (iii), (b), (c) & by hand; the bulk half (i), (ii) has no hypothesis on gravity, the rest assumes (FLM) and (Sep) & Lemma \ref{split}(3) in small dimensions: \texttt{check\_states.py}\\
+Theorem \ref{all} & by hand; the main step is due to \cite{HOW}; uses \cite[Proposition~8]{C} & \texttt{check\_states.py}, the mean purity\\
+Theorem \ref{time} & by hand; assumes (FLM) with extremal surfaces and (Sep) & \texttt{check\_curves.py}, the matchings\\\bottomrule
+\end{tabular}}
+
+\medskip\noindent The programs are in the folder \texttt{programs} of \url{https://github.com/arhancanli/quantavane-bulk-matter-entropy}. Each check has a control, a wrong statement that it has to reject, except 1.2, 1.3 and 2.0 of \texttt{check\_curves.py}, which compare integers. \texttt{check\_curves.py} uses integers, except for the matchings; the other two use floating point numbers.
+
+\section*{Earlier work}
+Besides the work named under Credit we found no earlier paper with the statements of Theorems \ref{part}(a), \ref{field} and \ref{time}. The search (24 December 2026) covered the titles of all papers on INSPIRE that cite \cite{AHR}, \cite{AEPU}, \cite{HS}, \cite{ABC}, \cite{AMM} or \cite{CDDS1,CDDS2}, the first results on GitHub, passages in 18 papers near our lemmas, and the record of \cite{Li}, whose DOI leads to version 4 of 23 December 2026. The search is not complete: DataCite did not answer; Zenodo, HAL and hexagonmath.org were not searched for these statements; from the arXiv listings hep-th, quant-ph and math-ph of December 2026, and from the papers since July 2026 that cite \cite{HNQTWY} or \cite{CSWZ}, we read only the titles that a filter of key words left.
+
+\section*{Statement on the use of artificial intelligence, and status}
+AI tools were used for assistance in all parts of this work: finding and writing the proofs, the programs, the literature search, the internal checks and the text. The author takes responsibility for the content. This is a preprint. It has not been peer reviewed, and nobody outside the project has checked it.
+
+\begin{thebibliography}{99}\small\setlength{\itemsep}{0pt}
+\bibitem{ABC} C.~A.~Ag\'on, P.~Bueno, H.~Casini, Tripartite information at long distances, SciPost Phys.\ 12 (2022) 153, arXiv:2109.09179.
+\bibitem{AMM} C.~A.~Ag\'on, J.~Molina-Vilaplana, J.~Moreno, Monogamous quantum corrections to holographic mutual information, arXiv:2610.00670.
+\bibitem{AEPU} C.~Akers, N.~Engelhardt, G.~Penington, M.~Usatyuk, Quantum maximin surfaces, JHEP 08 (2020) 140, arXiv:1912.02799.
+\bibitem{AHR} C.~Akers, S.~Hern\'andez-Cuenca, P.~Rath, Quantum extremal surfaces and the holographic entropy cone, JHEP 11 (2021) 177, arXiv:2108.07280.
+\bibitem{AFP} L.~Ambrosio, N.~Fusco, D.~Pallara, Functions of Bounded Variation and Free Discontinuity Problems, Oxford University Press, 2000.
+\bibitem{A} H.~Araki, Relative entropy of states of von Neumann algebras, Publ.\ RIMS Kyoto Univ.\ 11 (1976) 809--833.
+\bibitem{B} N.~Bao, S.~Nezami, H.~Ooguri, B.~Stoica, J.~Sully, M.~Walter, The holographic entropy cone, JHEP 09 (2015) 130, arXiv:1505.07839.
+\bibitem{BDL} D.~Buchholz, S.~Doplicher, R.~Longo, On Noether's theorem in quantum field theory, Ann.\ Phys.\ 170 (1986) 1--17.
+\bibitem{C} A.~Canli, Which entropy inequalities pass from bulk matter to the boundary? In the graph model the complete set of $n$-party holographic inequalities passes only for $n\le4$, version 3.1, 24 December 2026, \url{https://github.com/arhancanli/quantavane-bulk-entropy-inequalities}.
+\bibitem{CH} H.~Casini, M.~Huerta, Reduced density matrix and internal dynamics for multicomponent regions, Class.\ Quantum Grav.\ 26 (2009) 185005, arXiv:0903.5284.
+\bibitem{CDDS1} O.~A.~Castro-Alvaredo, C.~De Fazio, B.~Doyon, I.~M.~Sz\'ecs\'enyi, Entanglement content of quantum particle excitations I. Free field theory, arXiv:1806.03247.
+\bibitem{CDDS2} O.~A.~Castro-Alvaredo, C.~De Fazio, B.~Doyon, I.~M.~Sz\'ecs\'enyi, Entanglement content of quantum particle excitations II. Disconnected regions and logarithmic negativity, arXiv:1904.01035.
+\bibitem{CSWZ} B.~Czech, S.~Shuai, Y.~Wang, D.~Zhang, Holographic entropy inequalities and the topology of entanglement wedge nesting, Phys.\ Rev.\ D 109 (2024) L101903, arXiv:2309.15145.
+\bibitem{EW} N.~Engelhardt, A.~C.~Wall, Quantum extremal surfaces: holographic entanglement entropy beyond the classical regime, JHEP 01 (2015) 073, arXiv:1408.3203.
+\bibitem{FLM} T.~Faulkner, A.~Lewkowycz, J.~Maldacena, Quantum corrections to holographic entanglement entropy, JHEP 11 (2013) 074, arXiv:1307.2892.
+\bibitem{Fe} H.~Federer, Geometric Measure Theory, Springer, 1969.
+\bibitem{HHM} P.~Hayden, M.~Headrick, A.~Maloney, Holographic mutual information is monogamous, Phys.\ Rev.\ D 87 (2013) 046003, arXiv:1107.2940.
+\bibitem{HNQTWY} P.~Hayden, S.~Nezami, X.-L.~Qi, N.~Thomas, M.~Walter, Z.~Yang, Holographic duality from random tensor networks, JHEP 11 (2016) 009, arXiv:1601.01694.
+\bibitem{HHR} T.~He, V.~E.~Hubeny, M.~Rangamani, Superbalance of holographic entropy inequalities, arXiv:2002.04558.
+\bibitem{HC} S.~Hern\'andez-Cuenca, The holographic entropy cone for five regions, Phys.\ Rev.\ D 100 (2019) 026004, arXiv:1903.09148.
+\bibitem{H} A.~J.~Hoffman, On approximate solutions of systems of linear inequalities, J.\ Res.\ Nat.\ Bur.\ Standards 49 (1952) 263--265.
+\bibitem{HS} S.~Hollands, K.~Sanders, Entanglement measures and their properties in quantum field theory, arXiv:1702.04924.
+\bibitem{HOW} M.~Horodecki, J.~Oppenheim, A.~Winter, Quantum state merging and negative information, Commun.\ Math.\ Phys.\ 269 (2007) 107--136, arXiv:quant-ph/0512247.
+\bibitem{HRT} V.~E.~Hubeny, M.~Rangamani, T.~Takayanagi, A covariant holographic entanglement entropy proposal, JHEP 07 (2007) 062, arXiv:0705.0016.
+\bibitem{Li} Y.~Li, In the graph model, holographic entropy inequalities satisfied by every bulk grouping can fail on the boundary, Zenodo, 23 December 2026, doi:10.5281/zenodo.25553826.
+\bibitem{LX} R.~Longo, F.~Xu, Relative entropy in CFT, Adv.\ Math.\ 337 (2018) 139--170, arXiv:1712.07283.
+\bibitem{SVW} J.~A.~Smolin, F.~Verstraete, A.~Winter, Entanglement of assistance and multipartite state distillation, Phys.\ Rev.\ A 72 (2005) 052317, arXiv:quant-ph/0505038.
+\bibitem{So} A.~Sokolovs, Tripartite information of free fermions: a universal entanglement coefficient from the sine kernel, arXiv:2603.03103.
+\bibitem{W} R.~F.~Werner, Local preparability of states and the split property in quantum field theory, Lett.\ Math.\ Phys.\ 13 (1987) 325--329.
+\bibitem{X} F.~Xu, Some results on relative entropy in quantum field theory, Commun.\ Math.\ Phys.\ 374 (2020), doi:10.1007/s00220-019-03367-x, arXiv:1810.10642.
+\bibitem{Y} J.~Yngvason, Localization and entanglement in relativistic quantum physics, arXiv:1401.2652.
+\end{thebibliography}
+\end{document}

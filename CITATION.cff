@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this paper or the programs, please cite them as below. The conjectures discussed here are due to C. Akers, S. Hernández-Cuenca and P. Rath, arXiv:2108.07280; they were first refuted, in the graph model, by Y. Li, doi:10.5281/zenodo.25553826."
+title: "Do holographic entropy inequalities pass from bulk matter to the boundary? Particles, free fields and the size of the bulk regions"
+authors:
+  - family-names: Canli
+    given-names: Arhan
+    affiliation: Quantavane
+    email: arhan@quantavane.com
+date-released: 2026-12-24
+version: "1.0"
+license: CC-BY-4.0
+repository-code: "https://github.com/arhancanli/quantavane-bulk-matter-entropy"
