@@ -27,3 +27,5 @@ jobs:
         run: ./run_and_check.sh python3 check_particles.py
       - name: Program 3
         run: ./run_and_check.sh python3 check_states.py
+      - name: Program 4
+        run: ./run_and_check.sh python3 check_regions.py

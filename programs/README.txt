@@ -1,5 +1,5 @@
-Three test programs. They test steps of the proofs in ../paper; they are not a part of the proofs.
-Python 3.9 or newer; check_particles.py and check_states.py need numpy. Together they need less than one minute.
+Four test programs. They test steps of the proofs in ../paper; they are not a part of the proofs.
+Python 3.9 or newer; check_particles.py, check_states.py and check_regions.py need numpy. Together they need less than one minute.
 ./run_and_check.sh python3 PROGRAM runs a program and fails unless its output has exactly one RESULT line, RESULT ALL CHECKS PASSED.
 Each check contains a control, a wrong statement that has to be rejected, except 1.2, 1.3 and 2.0 of check_curves.py, which compare integers.
 
@@ -18,5 +18,11 @@ Each check contains a control, a wrong statement that has to be rejected, except
 3. python3 check_states.py
    1    Lemma 8(3) in small dimensions: entropies add for regions that take whole modes. Control: divided modes.
    2    The mean purity in the proof of Theorem 10 (sampled).
-No program tests Lemma 6, Theorem 4(iii) or the statements on quantum fields.
+4. python3 check_regions.py
+   1    Lemma 14 for two tables on eight cells. Control: one particle and a GHZ state, which are not monogamous and break the bound.
+   2    Lemma 16 for 400 random states on 3 x 3 dimensions. Control: 20 times the bound.
+   3    Lemma 19 for two particles with a pair of maximally entangled spins, spread over three and four cells, and the weights for three
+        cells. Control: for four cells of equal mass the tripartite information of the positions is positive.
+   4    The identity of three matrices and the energy levels in the proof of Proposition 12. Control: twice the angle.
+No program tests Lemma 6, Theorem 4(iii), Theorems 15, 17, 18 and 20 themselves or the statements on quantum fields.
 inequalities.json is taken from https://github.com/arhancanli/quantavane-bulk-entropy-inequalities.
